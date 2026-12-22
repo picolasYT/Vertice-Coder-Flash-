@@ -1,0 +1,12 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "vertice/vertice-coder-flash-3b",
+  "providers": {
+    "vertice": {
+      "name": "Vertice Coder",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {"baseURL": "http://127.0.0.1:8080/v1"},
+      "models": {"vertice-coder-flash-3b": {"name": "Vertice Coder Flash 3B"}}
+    }
+  }
+}
